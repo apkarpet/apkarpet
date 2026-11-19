@@ -35,10 +35,19 @@
 ![Terminal](https://img.shields.io/badge/Terminal-4D4D4D?style=for-the-badge&logo=gnumetadata&logoColor=white)
 ---
 
+## Projects
+* **[EuroLeague Fantasy assistant](https://github.com/apkarpet/euroleague-fantasy)**: player projections, an exact team optimiser and a Monte Carlo round simulator for the EuroLeague Fantasy Challenge.
+* **[CEID Notes](https://github.com/apkarpet/ceid-notes)**: open study guides and exam archive for CEID courses, live at [ceid.gr](https://ceid.gr/).
+* **[LSH](https://github.com/apkarpet/Projects/tree/main/selfmade/c_c%2B%2B)**: a tiny Unix shell in C.
+
 ## University Work Repositories
-* **[Clang](https://github.com/apkapet/Clang)**: My C programming labwork and logic puzzles.
-* **[RISCV-Labs](https://github.com/apkarpet/RISC-V)**: Assembly language and architecture projects.
-* **[Compilers](https://github.com/apkarpet/Compilers)**: SQL Compiler and Python side Projects.
+* **[Compilers](https://github.com/apkarpet/Compilers)**: SQL compiler in Flex/Bison and a Python course-recommendation app.
+* **[Data Structures](https://github.com/apkarpet/DataStructures)**: sorting, searching, AVL trees and hash tables over real trade data.
+* **[RISC-V Labs](https://github.com/apkarpet/RISC-V)**: assembly language and architecture projects.
+* **[Clang](https://github.com/apkarpet/Clang)**: my C programming labwork and logic puzzles.
+
+All of them are listed in **[Projects](https://github.com/apkarpet/Projects)**.
+
 ---
 
 ## Misc:
