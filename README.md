@@ -41,6 +41,8 @@
 * **[LSH](https://github.com/apkarpet/Projects/tree/main/selfmade/c_c%2B%2B)**: a tiny Unix shell in C.
 
 ## University Work Repositories
+* **[Database Lab Project](https://github.com/apkarpet/ceid-db-project2)**: a library-chain database in MySQL 8 with triggers, stored procedures, index benchmarks over 150,000 loans and a Java Swing client. Built with Georgios Kandilas.
+* **[OS Project 1](https://github.com/apkarpet/ceid-os-project1)**: a bash book catalogue, a charging station in C with fork, shared memory and semaphores, and CPU scheduling.
 * **[Compilers](https://github.com/apkarpet/Compilers)**: SQL compiler in Flex/Bison and a Python course-recommendation app.
 * **[Data Structures](https://github.com/apkarpet/DataStructures)**: sorting, searching, AVL trees and hash tables over real trade data.
 * **[RISC-V Labs](https://github.com/apkarpet/RISC-V)**: assembly language and architecture projects.
