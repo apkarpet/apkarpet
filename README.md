@@ -39,6 +39,9 @@
 * **[EuroLeague Fantasy assistant](https://github.com/apkarpet/euroleague-fantasy)**: player projections, an exact team optimiser and a Monte Carlo round simulator for the EuroLeague Fantasy Challenge.
 * **[CEID Notes](https://github.com/apkarpet/ceid-notes)**: open study guides and exam archive for CEID courses, live at [ceid.gr](https://ceid.gr/).
 * **[LSH](https://github.com/apkarpet/Projects/tree/main/selfmade/c_c%2B%2B)**: a tiny Unix shell in C.
+* **CEID Dashboard** (private repo): a local-first dashboard for my semester, with classes, deadlines, grades and study planning.
+* **Voice Stats** (private repo): basketball stat keeping by voice, in Greek and fully offline. Work in progress.
+* **Frappacers HQ** (private repo): stats, scouting and a game simulator for my basketball team.
 
 ## University Work Repositories
 * **[Database Lab Project](https://github.com/apkarpet/ceid-db-project2)**: a library-chain database in MySQL 8 with triggers, stored procedures, index benchmarks over 150,000 loans and a Java Swing client. Built with Georgios Kandilas.
